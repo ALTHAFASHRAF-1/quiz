@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Digital Madrasa – Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <h1>📖 Online Digital Madrasa</h1>
+      <p class="subtitle">Interactive Quiz Platform</p>
+    </div>
+  </header>
+
+  <main id="app">
+    <!-- HOME SCREEN -->
+    <section id="home-screen" class="screen active">
+      <div class="home-grid">
+        <div class="intro-card">
+          <h2>Welcome, Student!</h2>
+          <p>Choose a subject below to begin your quiz. Questions are organized by topic for easy revision.</p>
+          <div class="stats-bar">
+            <div class="stat"><span id="total-subjects">5</span><small>Subjects</small></div>
+            <div class="stat"><span id="total-questions">0</span><small>Questions</small></div>
+            <div class="stat"><span id="best-score">–</span><small>Best Score</small></div>
+          </div>
+        </div>
+        <div id="subject-cards" class="subject-cards"></div>
+      </div>
+    </section>
+
+    <!-- QUIZ SCREEN -->
+    <section id="quiz-screen" class="screen">
+      <div class="quiz-topbar">
+        <button id="back-btn" class="btn ghost">← Back</button>
+        <div class="quiz-meta">
+          <span id="quiz-subject-name"></span>
+          <span id="quiz-progress">1 / 1</span>
+        </div>
+        <div class="quiz-timer" id="quiz-timer">00:00</div>
+      </div>
+      <div class="progress-track"><div id="progress-fill" class="progress-fill"></div></div>
+
+      <div class="quiz-body">
+        <div class="topic-badge" id="topic-badge">Topic</div>
+        <h2 id="question-text" class="question-text"></h2>
+        <div id="options" class="options"></div>
+        <div id="feedback" class="feedback"></div>
+        <div class="quiz-actions">
+          <button id="next-btn" class="btn primary" disabled>Next →</button>
+          <button id="skip-btn" class="btn ghost">Skip</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESULT SCREEN -->
+    <section id="result-screen" class="screen">
+      <div class="result-card">
+        <h2>Quiz Complete!</h2>
+        <div class="result-circle" id="result-circle">
+          <span id="result-percent">0%</span>
+        </div>
+        <p id="result-message"></p>
+        <div class="result-stats">
+          <div class="rstat"><strong id="r-correct">0</strong><small>Correct</small></div>
+          <div class="rstat"><strong id="r-wrong">0</strong><small>Wrong</small></div>
+          <div class="rstat"><strong id="r-total">0</strong><small>Total</small></div>
+        </div>
+        <div class="result-actions">
+          <button id="retry-btn" class="btn primary">Retry</button>
+          <button id="home-btn" class="btn ghost">Home</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2024 Online Digital Madrasa – Built for Interactive Learning</p>
+  </footer>
+
+  <script src="data/fiqh.js"></script>
+  <script src="data/tajweed.js"></script>
+  <script src="data/duroos.js"></script>
+  <script src="data/lisan.js"></script>
+  <script src="data/tareekh.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
